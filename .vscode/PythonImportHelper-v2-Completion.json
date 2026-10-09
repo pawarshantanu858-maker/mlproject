@@ -98,6 +98,14 @@
     },
     {
         "label": "logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
         "kind": 6,
         "isExtraImport": true,
         "importPath": "logging",
@@ -19416,7 +19424,7 @@
         "kind": 6,
         "importPath": "src.exception",
         "description": "src.exception",
-        "peekOfCode": "class CustomException(Exception):\n    def __init__(self, err, error_detail: sys):\n        super().__init__(err)\n        self.error_message = error_message_detail(err, error_detail=error_detail)\n    def __str__(self):\n        return self.error_message",
+        "peekOfCode": "class CustomException(Exception):\n    def __init__(self, err, error_detail: sys):\n        super().__init__(err)\n        self.error_message = error_message_detail(err, error_detail=error_detail)\n    def __str__(self):\n        return self.error_message\nif __name__ == \"__main__\":\n    try:\n        a = 1 / 0\n    except Exception as e:",
         "detail": "src.exception",
         "documentation": {}
     },
