@@ -154,6 +154,30 @@
         "documentation": {}
     },
     {
+        "label": "CustomException",
+        "importPath": "src.exception",
+        "description": "src.exception",
+        "isExtraImport": true,
+        "detail": "src.exception",
+        "documentation": {}
+    },
+    {
+        "label": "CustomException",
+        "importPath": "src.exception",
+        "description": "src.exception",
+        "isExtraImport": true,
+        "detail": "src.exception",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
         "label": "logging",
         "importPath": "src.logger",
         "description": "src.logger",
@@ -192,6 +216,87 @@
         "description": "dataclasses",
         "isExtraImport": true,
         "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformation",
+        "importPath": "src.components.data_transformation",
+        "description": "src.components.data_transformation",
+        "isExtraImport": true,
+        "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformationConfig",
+        "importPath": "src.components.data_transformation",
+        "description": "src.components.data_transformation",
+        "isExtraImport": true,
+        "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnTransformer",
+        "importPath": "sklearn.compose",
+        "description": "sklearn.compose",
+        "isExtraImport": true,
+        "detail": "sklearn.compose",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleImputer",
+        "importPath": "sklearn.impute",
+        "description": "sklearn.impute",
+        "isExtraImport": true,
+        "detail": "sklearn.impute",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "OneHotEncoder",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "save_object",
+        "importPath": "src .utils",
+        "description": "src .utils",
+        "isExtraImport": true,
+        "detail": "src .utils",
         "documentation": {}
     },
     {
@@ -314,6 +419,39 @@
         "description": "datetime",
         "isExtraImport": true,
         "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "pickle",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pickle",
+        "description": "pickle",
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "decode_long",
+        "importPath": "pickle",
+        "description": "pickle",
+        "isExtraImport": true,
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "Pickler",
+        "importPath": "pickle",
+        "description": "pickle",
+        "isExtraImport": true,
+        "detail": "pickle",
+        "documentation": {}
+    },
+    {
+        "label": "Unpickler",
+        "importPath": "pickle",
+        "description": "pickle",
+        "isExtraImport": true,
+        "detail": "pickle",
         "documentation": {}
     },
     {
@@ -5206,39 +5344,6 @@
         "importPath": "re.",
         "description": "re.",
         "detail": "re.",
-        "documentation": {}
-    },
-    {
-        "label": "pickle",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "pickle",
-        "description": "pickle",
-        "detail": "pickle",
-        "documentation": {}
-    },
-    {
-        "label": "decode_long",
-        "importPath": "pickle",
-        "description": "pickle",
-        "isExtraImport": true,
-        "detail": "pickle",
-        "documentation": {}
-    },
-    {
-        "label": "Pickler",
-        "importPath": "pickle",
-        "description": "pickle",
-        "isExtraImport": true,
-        "detail": "pickle",
-        "documentation": {}
-    },
-    {
-        "label": "Unpickler",
-        "importPath": "pickle",
-        "description": "pickle",
-        "isExtraImport": true,
-        "detail": "pickle",
         "documentation": {}
     },
     {
@@ -19479,6 +19584,24 @@
         "documentation": {}
     },
     {
+        "label": "DataTransformationConfig",
+        "kind": 6,
+        "importPath": "src.components.data_transformation",
+        "description": "src.components.data_transformation",
+        "peekOfCode": "class DataTransformationConfig:\n    preproccesor_obj_file_path = os.path.join('artifacts', \"preprocessor.pkl\")\nclass DataTransformation:\n    def __init__(self):\n        self.data_transformation_config=DataTransformationConfig()    \n    def get_data_transformer_object(self):  \n        \"\"\"This function is responsible for data transformation\"\"\"\n        try:\n            numerical_columns = ['writing_score', 'reading_score']\n            categorical_columns = [",
+        "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "DataTransformation",
+        "kind": 6,
+        "importPath": "src.components.data_transformation",
+        "description": "src.components.data_transformation",
+        "peekOfCode": "class DataTransformation:\n    def __init__(self):\n        self.data_transformation_config=DataTransformationConfig()    \n    def get_data_transformer_object(self):  \n        \"\"\"This function is responsible for data transformation\"\"\"\n        try:\n            numerical_columns = ['writing_score', 'reading_score']\n            categorical_columns = [\n                'gender',\n                'race_ethnicity',",
+        "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
         "label": "CustomException",
         "kind": 6,
         "importPath": "src.exception",
@@ -19494,6 +19617,15 @@
         "description": "src.exception",
         "peekOfCode": "def error_message_detail(err, error_detail: sys):\n    _, _, exc_tb = error_detail.exc_info()\n    file_name = exc_tb.tb_frame.f_code.co_filename\n    error_message = \"Error occurred in python script name [{0}] line number [{1}] error message [{2}]\".format(\n        file_name, exc_tb.tb_lineno, str(err))\n    return error_message\nclass CustomException(Exception):\n    def __init__(self, err, error_detail: sys):\n        super().__init__(err)\n        self.error_message = error_message_detail(err, error_detail=error_detail)",
         "detail": "src.exception",
+        "documentation": {}
+    },
+    {
+        "label": "save_object",
+        "kind": 2,
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "peekOfCode": "def save_object(file_path, obj):\n    try:\n        dir_path = os.path.dirname(file_path)\n        os.makedirs(dir_path, exist_ok=True)\n        with open(file_path, \"wb\") as file_obj:\n            pickle.dump(obj, file_obj)\n    except Exception as e:\n        raise CustomException(e, sys)",
+        "detail": "src.utils",
         "documentation": {}
     },
     {
