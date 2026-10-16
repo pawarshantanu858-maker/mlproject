@@ -170,6 +170,22 @@
         "documentation": {}
     },
     {
+        "label": "CustomException",
+        "importPath": "src.exception",
+        "description": "src.exception",
+        "isExtraImport": true,
+        "detail": "src.exception",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
         "label": "logging",
         "importPath": "src.logger",
         "description": "src.logger",
@@ -227,6 +243,14 @@
         "documentation": {}
     },
     {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
         "label": "DataTransformation",
         "importPath": "src.components.data_transformation",
         "description": "src.components.data_transformation",
@@ -240,6 +264,22 @@
         "description": "src.components.data_transformation",
         "isExtraImport": true,
         "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainerConfig",
+        "importPath": "src.components.model_trainer",
+        "description": "src.components.model_trainer",
+        "isExtraImport": true,
+        "detail": "src.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainer",
+        "importPath": "src.components.model_trainer",
+        "description": "src.components.model_trainer",
+        "isExtraImport": true,
+        "detail": "src.components.model_trainer",
         "documentation": {}
     },
     {
@@ -297,6 +337,102 @@
         "description": "src .utils",
         "isExtraImport": true,
         "detail": "src .utils",
+        "documentation": {}
+    },
+    {
+        "label": "RandomForestRegressor",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "GradientBoostingRegressor",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "AdaBoostRegressor",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "LinearRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "DecisionTreeRegressor",
+        "importPath": "sklearn.tree",
+        "description": "sklearn.tree",
+        "isExtraImport": true,
+        "detail": "sklearn.tree",
+        "documentation": {}
+    },
+    {
+        "label": "XGBRegressor",
+        "importPath": "xgboost",
+        "description": "xgboost",
+        "isExtraImport": true,
+        "detail": "xgboost",
+        "documentation": {}
+    },
+    {
+        "label": "CatBoostRegressor",
+        "importPath": "catboost",
+        "description": "catboost",
+        "isExtraImport": true,
+        "detail": "catboost",
+        "documentation": {}
+    },
+    {
+        "label": "r2_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "r2_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "save_object",
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "isExtraImport": true,
+        "detail": "src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_model",
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "isExtraImport": true,
+        "detail": "src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "KNeighborsRegressor",
+        "importPath": "sklearn.neighbors",
+        "description": "sklearn.neighbors",
+        "isExtraImport": true,
+        "detail": "sklearn.neighbors",
         "documentation": {}
     },
     {
@@ -19584,6 +19720,15 @@
         "documentation": {}
     },
     {
+        "label": "os.environ[\"LOKY_MAX_CPU_COUNT\"]",
+        "kind": 5,
+        "importPath": "src.components.data_ingestion",
+        "description": "src.components.data_ingestion",
+        "peekOfCode": "os.environ[\"LOKY_MAX_CPU_COUNT\"] = \"4\"\nimport sys\nfrom src.exception import CustomException\nfrom src.logger import logging\nimport pandas as pd\nfrom sklearn.model_selection import train_test_split\nfrom dataclasses import dataclass\nfrom src.components.data_transformation import DataTransformation   \nfrom src.components.data_transformation import DataTransformationConfig\nfrom src.components.model_trainer import ModelTrainerConfig",
+        "detail": "src.components.data_ingestion",
+        "documentation": {}
+    },
+    {
         "label": "DataTransformationConfig",
         "kind": 6,
         "importPath": "src.components.data_transformation",
@@ -19599,6 +19744,24 @@
         "description": "src.components.data_transformation",
         "peekOfCode": "class DataTransformation:\n    def __init__(self):\n        self.data_transformation_config=DataTransformationConfig()    \n    def get_data_transformer_object(self):  \n        \"\"\"This function is responsible for data transformation\"\"\"\n        try:\n            numerical_columns = ['writing_score', 'reading_score']\n            categorical_columns = [\n                'gender',\n                'race_ethnicity',",
         "detail": "src.components.data_transformation",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainerConfig",
+        "kind": 6,
+        "importPath": "src.components.model_trainer",
+        "description": "src.components.model_trainer",
+        "peekOfCode": "class ModelTrainerConfig:\n    trained_model_file_path = os.path.join(\"artifacts\", \"model.pkl\")\nclass ModelTrainer:\n    def __init__(self):   \n        self.model_trainer_config=ModelTrainerConfig() \n    def initiate_model_trainer(self, train_array, test_array):\n        try:\n            logging.info(\"Split training and test input data\")\n            X_train, y_train, X_test, y_test = (\n                train_array[:, :-1],",
+        "detail": "src.components.model_trainer",
+        "documentation": {}
+    },
+    {
+        "label": "ModelTrainer",
+        "kind": 6,
+        "importPath": "src.components.model_trainer",
+        "description": "src.components.model_trainer",
+        "peekOfCode": "class ModelTrainer:\n    def __init__(self):   \n        self.model_trainer_config=ModelTrainerConfig() \n    def initiate_model_trainer(self, train_array, test_array):\n        try:\n            logging.info(\"Split training and test input data\")\n            X_train, y_train, X_test, y_test = (\n                train_array[:, :-1],\n                train_array[:, -1],\n                test_array[:, :-1],",
+        "detail": "src.components.model_trainer",
         "documentation": {}
     },
     {
@@ -19624,7 +19787,16 @@
         "kind": 2,
         "importPath": "src.utils",
         "description": "src.utils",
-        "peekOfCode": "def save_object(file_path, obj):\n    try:\n        dir_path = os.path.dirname(file_path)\n        os.makedirs(dir_path, exist_ok=True)\n        with open(file_path, \"wb\") as file_obj:\n            pickle.dump(obj, file_obj)\n    except Exception as e:\n        raise CustomException(e, sys)",
+        "peekOfCode": "def save_object(file_path, obj):\n    try:\n        dir_path = os.path.dirname(file_path)\n        os.makedirs(dir_path, exist_ok=True)\n        with open(file_path, \"wb\") as file_obj:\n            pickle.dump(obj, file_obj)\n    except Exception as e:\n        raise CustomException(e, sys)\ndef evaluate_model(X_train, y_train, X_test, y_test, models):\n    try:",
+        "detail": "src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_model",
+        "kind": 2,
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "peekOfCode": "def evaluate_model(X_train, y_train, X_test, y_test, models):\n    try:\n        report = {}\n        for i in range(len(models)):\n            model = list(models.values())[i]\n            # Train model\n            model.fit(X_train, y_train)\n            # Predict Testing data\n            y_test_pred = model.predict(X_test)\n            y_train_pred = model.predict(X_train)",
         "detail": "src.utils",
         "documentation": {}
     },
