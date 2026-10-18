@@ -348,6 +348,14 @@
         "documentation": {}
     },
     {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
         "label": "save_object",
         "importPath": "src .utils",
         "description": "src .utils",
@@ -19731,6 +19739,46 @@
         "description": "flask",
         "isExtraImport": true,
         "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "CustomData",
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline.predict_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "PredictPipeline",
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline.predict_pipeline",
         "documentation": {}
     },
     {
@@ -101195,6 +101243,42 @@
         "description": "app",
         "peekOfCode": "math_score_val = request.form.get('math_score')\nif math_score_val is not None and math_score_val.strip() != \"\":\n    math_score = float(math_score_val)\nelse:\n    math_score = 0.0  # Or return an error message to the user",
         "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "application",
+        "description": "application",
+        "peekOfCode": "def index():\n    return render_template('index.html')\n@app.route('/predictdata', methods=['GET', 'POST'])\ndef predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')\n    else:\n        data = CustomData(\n            gender=request.form.get('gender'),\n            race_ethnicity=request.form.get('ethnicity'),",
+        "detail": "application",
+        "documentation": {}
+    },
+    {
+        "label": "predict_datapoint",
+        "kind": 2,
+        "importPath": "application",
+        "description": "application",
+        "peekOfCode": "def predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')\n    else:\n        data = CustomData(\n            gender=request.form.get('gender'),\n            race_ethnicity=request.form.get('ethnicity'),\n            parental_level_of_education=request.form.get('parental_level_of_education'),\n            lunch=request.form.get('lunch'),\n            test_preparation_course=request.form.get('test_preparation_course'),",
+        "detail": "application",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "application",
+        "description": "application",
+        "peekOfCode": "application = Flask(__name__)\napp =application\n##Route for a home page\n@app.route('/')\ndef index():\n    return render_template('index.html')\n@app.route('/predictdata', methods=['GET', 'POST'])\ndef predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')",
+        "detail": "application",
+        "documentation": {}
+    },
+    {
+        "label": "math_score_val",
+        "kind": 5,
+        "importPath": "application",
+        "description": "application",
+        "peekOfCode": "math_score_val = request.form.get('math_score')\nif math_score_val is not None and math_score_val.strip() != \"\":\n    math_score = float(math_score_val)\nelse:\n    math_score = 0.0  # Or return an error message to the user",
+        "detail": "application",
         "documentation": {}
     },
     {
