@@ -178,6 +178,14 @@
         "documentation": {}
     },
     {
+        "label": "CustomException",
+        "importPath": "src.exception",
+        "description": "src.exception",
+        "isExtraImport": true,
+        "detail": "src.exception",
+        "documentation": {}
+    },
+    {
         "label": "logging",
         "importPath": "src.logger",
         "description": "src.logger",
@@ -332,6 +340,14 @@
         "documentation": {}
     },
     {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
         "label": "save_object",
         "importPath": "src .utils",
         "description": "src .utils",
@@ -421,6 +437,14 @@
     },
     {
         "label": "evaluate_model",
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "isExtraImport": true,
+        "detail": "src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_object",
         "importPath": "src.utils",
         "description": "src.utils",
         "isExtraImport": true,
@@ -19686,6 +19710,46 @@
         "documentation": {}
     },
     {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "CustomData",
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline.predict_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "PredictPipeline",
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline.predict_pipeline",
+        "documentation": {}
+    },
+    {
         "label": "setup",
         "importPath": "setuptools",
         "description": "setuptools",
@@ -19765,6 +19829,24 @@
         "documentation": {}
     },
     {
+        "label": "PredictPipeline",
+        "kind": 6,
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "peekOfCode": "class PredictPipeline:\n    def __init__(self):\n        pass\n    def predict(self,features):\n        try:\n            model_path=os.path.join(\"artifacts\",\"model.pkl\")\n            preprocessor_path=os.path.join('artifacts','preprocessor.pkl')\n            print(\"Before Loading\")\n            model=load_object(file_path=model_path)\n            preprocessor=load_object(file_path=preprocessor_path)",
+        "detail": "src.pipeline.predict_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "CustomData",
+        "kind": 6,
+        "importPath": "src.pipeline.predict_pipeline",
+        "description": "src.pipeline.predict_pipeline",
+        "peekOfCode": "class CustomData:\n    def __init__(  self,\n        gender: str,\n        race_ethnicity: str,\n        parental_level_of_education: str,\n        lunch: str,\n        test_preparation_course: str,\n        reading_score: int,\n        writing_score: int,\n        math_score: int):",
+        "detail": "src.pipeline.predict_pipeline",
+        "documentation": {}
+    },
+    {
         "label": "CustomException",
         "kind": 6,
         "importPath": "src.exception",
@@ -19797,6 +19879,15 @@
         "importPath": "src.utils",
         "description": "src.utils",
         "peekOfCode": "def evaluate_model(X_train, y_train, X_test, y_test, models):\n    try:\n        report = {}\n        for i in range(len(models)):\n            model = list(models.values())[i]\n            # Train model\n            model.fit(X_train, y_train)\n            # Predict Testing data\n            y_test_pred = model.predict(X_test)\n            y_train_pred = model.predict(X_train)",
+        "detail": "src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_object",
+        "kind": 2,
+        "importPath": "src.utils",
+        "description": "src.utils",
+        "peekOfCode": "def load_object(file_path):\n        try:\n            with open(file_path, \"rb\") as file_obj:\n                return pickle.load(file_obj)\n        except Exception as e:\n            raise CustomException(e, sys)",
         "detail": "src.utils",
         "documentation": {}
     },
@@ -101068,6 +101159,42 @@
         "description": "venv.Tools.scripts.win_add2path",
         "peekOfCode": "DEFAULT = \"%PATH%\"\ndef modify():\n    pythonpath = os.path.dirname(os.path.normpath(sys.executable))\n    scripts = os.path.join(pythonpath, \"Scripts\")\n    appdata = os.environ[\"APPDATA\"]\n    if hasattr(site, \"USER_SITE\"):\n        usersite = site.USER_SITE.replace(appdata, \"%APPDATA%\")\n        userpath = os.path.dirname(usersite)\n        userscripts = os.path.join(userpath, \"Scripts\")\n    else:",
         "detail": "venv.Tools.scripts.win_add2path",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def index():\n    return render_template('index.html')\n@app.route('/predictdata', methods=['GET', 'POST'])\ndef predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')\n    else:\n        data = CustomData(\n            gender=request.form.get('gender'),\n            race_ethnicity=request.form.get('ethnicity'),",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "predict_datapoint",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')\n    else:\n        data = CustomData(\n            gender=request.form.get('gender'),\n            race_ethnicity=request.form.get('ethnicity'),\n            parental_level_of_education=request.form.get('parental_level_of_education'),\n            lunch=request.form.get('lunch'),\n            test_preparation_course=request.form.get('test_preparation_course'),",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "application = Flask(__name__)\napp =application\n##Route for a home page\n@app.route('/')\ndef index():\n    return render_template('index.html')\n@app.route('/predictdata', methods=['GET', 'POST'])\ndef predict_datapoint():\n    if request.method=='GET':\n        return render_template('home.html')",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "math_score_val",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "math_score_val = request.form.get('math_score')\nif math_score_val is not None and math_score_val.strip() != \"\":\n    math_score = float(math_score_val)\nelse:\n    math_score = 0.0  # Or return an error message to the user",
+        "detail": "app",
         "documentation": {}
     },
     {
